@@ -2,7 +2,7 @@
 
 A responsive e-commerce storefront built with React. Browse about 200 products, search, filter by category, sort, page through results, open a product page with an image gallery, and manage a cart that survives a page refresh.
 
-**Live demo:** _added after the first deploy (GitHub Pages)_
+**Live demo:** https://ashutoshpanda022.github.io/shoplite/
 
 ## Features
 
